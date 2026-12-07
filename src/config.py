@@ -28,3 +28,12 @@ LGBM_PARAMS = {
 }
 LGBM_MAX_ROUNDS = 2000
 LGBM_EARLY_STOPPING = 100
+
+# Scaling experiments. Row counts kept by every summary (the x-axis of plots 1 to 5).
+SIZES = (5_000, 10_000, 25_000, 50_000, 100_000, 250_000, 500_000, 1_000_000)
+# Coreset rough approximations: LightGBM, same settings, fitted on a small uniform sample with fewer rounds.
+ROUGH_SIZE = 20_000
+ROUGH_ROUNDS = 100
+N_ROUGH = 5
+LEVERAGE_MIX = 0.5   # p_i = mix * leverage_i / d + (1 - mix) / n, so no row has a vanishing probability
+TARGET = "target_w"

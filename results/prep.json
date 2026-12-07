@@ -1,0 +1,142 @@
+{
+  "raw": {
+    "rows": 5237980,
+    "columns": 17,
+    "stocks": 200,
+    "days": 481,
+    "stock_days": 95236,
+    "missing_by_column": {
+      "imbalance_size": 220,
+      "reference_price": 220,
+      "matched_size": 220,
+      "far_price": 2894342,
+      "near_price": 2857180,
+      "bid_price": 220,
+      "ask_price": 220,
+      "wap": 220,
+      "target": 88
+    }
+  },
+  "clean": {
+    "rows": 5237760,
+    "columns": 18,
+    "stocks": 200,
+    "days": 481,
+    "stock_days": 95232,
+    "missing_by_column": {
+      "far_price": 2894294,
+      "near_price": 2856960
+    }
+  },
+  "steps": [
+    {
+      "step": "repeated (stock, day, second) key",
+      "rows_affected": 0,
+      "action": "dropped",
+      "rows_after": 5237980
+    },
+    {
+      "step": "no order book",
+      "rows_affected": 220,
+      "action": "dropped",
+      "rows_after": 5237760
+    },
+    {
+      "step": "missing target",
+      "rows_affected": 0,
+      "action": "dropped",
+      "rows_after": 5237760
+    },
+    {
+      "step": "far price more than 10 sd from the reference price (log scale, fence from training days)",
+      "rows_affected": 172,
+      "action": "set to missing",
+      "rows_after": 5237760
+    },
+    {
+      "step": "target outside [-49.35, 52.24] bps (bounds from training days)",
+      "rows_affected": 10332,
+      "action": "clipped copy target_w, raw target kept",
+      "rows_after": 5237760
+    }
+  ],
+  "meta": {
+    "far_price_fence": {
+      "mean": -0.000296985966620799,
+      "sd": 0.043449316869592594,
+      "k": 10
+    },
+    "winsor_quantiles": [
+      0.001,
+      0.999
+    ],
+    "winsor_bounds": [
+      -49.35026,
+      52.239895
+    ],
+    "clipped_rows": {
+      "train": 8361,
+      "test": 1971
+    }
+  },
+  "split": {
+    "train_days": [
+      0,
+      384
+    ],
+    "test_days": [
+      385,
+      480
+    ],
+    "train_rows": 4181870,
+    "test_rows": 1055890,
+    "train_day_count": 385,
+    "test_day_count": 96
+  },
+  "encoded": {
+    "features": [
+      "signed_imbalance",
+      "abs_ratio",
+      "side_buy",
+      "side_sell",
+      "log_matched",
+      "spread_bps",
+      "near_gap",
+      "far_gap",
+      "near_missing",
+      "far_missing",
+      "ref_gap_bps",
+      "depth_imbalance",
+      "seconds",
+      "post",
+      "ret_10",
+      "ret_30",
+      "ret_60",
+      "d_imb_10",
+      "d_imb_60"
+    ],
+    "n_features": 19,
+    "train_shape": [
+      4181870,
+      19
+    ],
+    "test_shape": [
+      1055890,
+      19
+    ]
+  },
+  "target_train": {
+    "n": 4181870,
+    "mean": -0.047281188476041965,
+    "sd": 9.562873895108037,
+    "skew": 0.20636201355595823,
+    "excess_kurtosis": 22.30125435831461,
+    "quantiles": {
+      "0.001": -49.35026168823242,
+      "0.01": -25.990009307861328,
+      "0.5": -0.06973743438720703,
+      "0.99": 26.379823684692383,
+      "0.999": 52.23989486694336
+    }
+  }
+}

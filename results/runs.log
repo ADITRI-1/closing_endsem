@@ -1,0 +1,120 @@
+uniform   m=    5,000 rep=0 rmse=9.1904 gap=0.1802 build=0.0s train=1.5s
+leverage  m=    5,000 rep=0 rmse=9.0898 gap=0.1589 build=8.2s train=1.7s
+coreset   m=    5,000 rep=0 rmse=9.0877 gap=0.1504 build=45.1s train=1.4s
+uniform   m=   10,000 rep=0 rmse=8.9496 gap=0.1233 build=0.0s train=10.3s
+leverage  m=   10,000 rep=0 rmse=8.9191 gap=0.1144 build=8.2s train=1.4s
+coreset   m=   10,000 rep=0 rmse=8.8358 gap=0.0923 build=45.1s train=0.9s
+uniform   m=   25,000 rep=0 rmse=8.7624 gap=0.0728 build=0.0s train=1.0s
+leverage  m=   25,000 rep=0 rmse=8.7187 gap=0.0621 build=8.2s train=1.2s
+coreset   m=   25,000 rep=0 rmse=8.6709 gap=0.0469 build=45.1s train=1.1s
+uniform   m=   50,000 rep=0 rmse=8.6571 gap=0.0493 build=0.0s train=1.5s
+leverage  m=   50,000 rep=0 rmse=8.6346 gap=0.0412 build=8.2s train=1.5s
+coreset   m=   50,000 rep=0 rmse=8.5933 gap=0.0273 build=45.2s train=1.5s
+uniform   m=  100,000 rep=0 rmse=8.5994 gap=0.0328 build=0.0s train=2.2s
+leverage  m=  100,000 rep=0 rmse=8.5851 gap=0.0267 build=8.3s train=2.6s
+coreset   m=  100,000 rep=0 rmse=8.5664 gap=0.0170 build=45.3s train=9.3s
+uniform   m=  250,000 rep=0 rmse=8.5612 gap=0.0202 build=0.1s train=10.6s
+leverage  m=  250,000 rep=0 rmse=8.5417 gap=0.0137 build=8.3s train=3.9s
+coreset   m=  250,000 rep=0 rmse=8.5383 gap=0.0084 build=45.2s train=3.2s
+uniform   m=  500,000 rep=0 rmse=8.5370 gap=0.0128 build=0.0s train=5.1s
+leverage  m=  500,000 rep=0 rmse=8.5323 gap=0.0082 build=8.4s train=5.2s
+coreset   m=  500,000 rep=0 rmse=8.5256 gap=0.0045 build=45.3s train=4.6s
+uniform   m=1,000,000 rep=0 rmse=8.5267 gap=0.0073 build=0.1s train=8.9s
+leverage  m=1,000,000 rep=0 rmse=8.5238 gap=0.0045 build=8.7s train=7.8s
+coreset   m=1,000,000 rep=0 rmse=8.5225 gap=0.0020 build=45.6s train=7.6s
+uniform   m=    5,000 rep=1 rmse=9.1098 gap=0.1685 build=0.0s train=1.5s
+leverage  m=    5,000 rep=1 rmse=9.2136 gap=0.1741 build=8.2s train=2.3s
+coreset   m=    5,000 rep=1 rmse=9.0587 gap=0.1486 build=44.7s train=1.4s
+uniform   m=   10,000 rep=1 rmse=9.0009 gap=0.1308 build=0.0s train=1.8s
+leverage  m=   10,000 rep=1 rmse=8.9130 gap=0.1108 build=8.2s train=0.9s
+coreset   m=   10,000 rep=1 rmse=8.8343 gap=0.0860 build=44.7s train=1.2s
+uniform   m=   25,000 rep=1 rmse=8.7584 gap=0.0710 build=0.0s train=1.3s
+leverage  m=   25,000 rep=1 rmse=8.7329 gap=0.0661 build=8.2s train=2.4s
+coreset   m=   25,000 rep=1 rmse=8.6571 gap=0.0457 build=44.7s train=1.5s
+uniform   m=   50,000 rep=1 rmse=8.6730 gap=0.0508 build=0.0s train=1.7s
+leverage  m=   50,000 rep=1 rmse=8.6356 gap=0.0407 build=8.2s train=1.6s
+coreset   m=   50,000 rep=1 rmse=8.5913 gap=0.0259 build=44.7s train=1.7s
+uniform   m=  100,000 rep=1 rmse=8.6057 gap=0.0325 build=0.0s train=2.4s
+leverage  m=  100,000 rep=1 rmse=8.5778 gap=0.0245 build=8.2s train=2.2s
+coreset   m=  100,000 rep=1 rmse=8.5560 gap=0.0168 build=44.8s train=2.5s
+uniform   m=  250,000 rep=1 rmse=8.5641 gap=0.0196 build=0.0s train=3.5s
+leverage  m=  250,000 rep=1 rmse=8.5433 gap=0.0141 build=8.3s train=3.5s
+coreset   m=  250,000 rep=1 rmse=8.5345 gap=0.0084 build=44.8s train=3.2s
+uniform   m=  500,000 rep=1 rmse=8.5395 gap=0.0129 build=0.0s train=5.5s
+leverage  m=  500,000 rep=1 rmse=8.5317 gap=0.0084 build=8.4s train=4.7s
+coreset   m=  500,000 rep=1 rmse=8.5263 gap=0.0047 build=44.9s train=4.8s
+uniform   m=1,000,000 rep=1 rmse=8.5266 gap=0.0074 build=0.1s train=8.6s
+leverage  m=1,000,000 rep=1 rmse=8.5213 gap=0.0044 build=8.6s train=8.2s
+coreset   m=1,000,000 rep=1 rmse=8.5216 gap=0.0023 build=45.2s train=7.3s
+uniform   m=    5,000 rep=2 rmse=9.2494 gap=0.1866 build=0.0s train=1.4s
+leverage  m=    5,000 rep=2 rmse=9.1332 gap=0.1677 build=8.2s train=0.8s
+coreset   m=    5,000 rep=2 rmse=9.0306 gap=0.1466 build=37.8s train=1.0s
+uniform   m=   10,000 rep=2 rmse=8.9668 gap=0.1295 build=0.0s train=1.3s
+leverage  m=   10,000 rep=2 rmse=8.8938 gap=0.1087 build=8.2s train=1.5s
+coreset   m=   10,000 rep=2 rmse=8.8398 gap=0.0878 build=37.8s train=0.7s
+uniform   m=   25,000 rep=2 rmse=8.7547 gap=0.0730 build=0.0s train=0.9s
+leverage  m=   25,000 rep=2 rmse=8.7171 gap=0.0631 build=8.2s train=1.5s
+coreset   m=   25,000 rep=2 rmse=8.6563 gap=0.0449 build=37.8s train=1.5s
+uniform   m=   50,000 rep=2 rmse=8.6655 gap=0.0509 build=0.0s train=1.2s
+leverage  m=   50,000 rep=2 rmse=8.6290 gap=0.0398 build=8.2s train=1.2s
+coreset   m=   50,000 rep=2 rmse=8.5814 gap=0.0271 build=37.8s train=1.3s
+uniform   m=  100,000 rep=2 rmse=8.6020 gap=0.0324 build=0.0s train=2.7s
+leverage  m=  100,000 rep=2 rmse=8.5751 gap=0.0258 build=8.2s train=1.8s
+coreset   m=  100,000 rep=2 rmse=8.5592 gap=0.0170 build=37.8s train=2.0s
+uniform   m=  250,000 rep=2 rmse=8.5561 gap=0.0198 build=0.0s train=2.8s
+leverage  m=  250,000 rep=2 rmse=8.5392 gap=0.0136 build=8.3s train=4.7s
+coreset   m=  250,000 rep=2 rmse=8.5359 gap=0.0086 build=37.9s train=4.5s
+uniform   m=  500,000 rep=2 rmse=8.5445 gap=0.0126 build=0.0s train=7.0s
+leverage  m=  500,000 rep=2 rmse=8.5315 gap=0.0080 build=8.4s train=5.2s
+coreset   m=  500,000 rep=2 rmse=8.5238 gap=0.0046 build=38.0s train=5.2s
+uniform   m=1,000,000 rep=2 rmse=8.5318 gap=0.0074 build=0.1s train=12.4s
+leverage  m=1,000,000 rep=2 rmse=8.5226 gap=0.0043 build=8.5s train=8.8s
+coreset   m=1,000,000 rep=2 rmse=8.5219 gap=0.0025 build=38.1s train=7.8s
+uniform   m=    5,000 rep=3 rmse=9.2105 gap=0.1861 build=0.0s train=0.8s
+leverage  m=    5,000 rep=3 rmse=9.1984 gap=0.1777 build=8.2s train=0.9s
+coreset   m=    5,000 rep=3 rmse=9.0866 gap=0.1569 build=35.8s train=1.3s
+uniform   m=   10,000 rep=3 rmse=8.9464 gap=0.1239 build=0.0s train=0.9s
+leverage  m=   10,000 rep=3 rmse=8.9037 gap=0.1130 build=8.2s train=0.9s
+coreset   m=   10,000 rep=3 rmse=8.8377 gap=0.0915 build=35.8s train=0.9s
+uniform   m=   25,000 rep=3 rmse=8.7454 gap=0.0721 build=0.0s train=1.0s
+leverage  m=   25,000 rep=3 rmse=8.7257 gap=0.0644 build=8.2s train=1.0s
+coreset   m=   25,000 rep=3 rmse=8.6515 gap=0.0446 build=35.8s train=0.9s
+uniform   m=   50,000 rep=3 rmse=8.6654 gap=0.0504 build=0.0s train=1.2s
+leverage  m=   50,000 rep=3 rmse=8.6417 gap=0.0403 build=8.2s train=1.2s
+coreset   m=   50,000 rep=3 rmse=8.6000 gap=0.0276 build=35.8s train=1.2s
+uniform   m=  100,000 rep=3 rmse=8.6019 gap=0.0323 build=0.0s train=1.7s
+leverage  m=  100,000 rep=3 rmse=8.5807 gap=0.0264 build=8.2s train=2.0s
+coreset   m=  100,000 rep=3 rmse=8.5629 gap=0.0172 build=35.8s train=1.5s
+uniform   m=  250,000 rep=3 rmse=8.5618 gap=0.0202 build=0.0s train=3.0s
+leverage  m=  250,000 rep=3 rmse=8.5460 gap=0.0142 build=8.3s train=3.0s
+coreset   m=  250,000 rep=3 rmse=8.5334 gap=0.0085 build=35.8s train=2.9s
+uniform   m=  500,000 rep=3 rmse=8.5393 gap=0.0128 build=0.0s train=4.3s
+leverage  m=  500,000 rep=3 rmse=8.5302 gap=0.0085 build=8.3s train=4.1s
+coreset   m=  500,000 rep=3 rmse=8.5270 gap=0.0046 build=35.9s train=4.2s
+uniform   m=1,000,000 rep=3 rmse=8.5282 gap=0.0074 build=0.1s train=8.0s
+leverage  m=1,000,000 rep=3 rmse=8.5235 gap=0.0046 build=8.5s train=7.4s
+coreset   m=1,000,000 rep=3 rmse=8.5236 gap=0.0024 build=36.1s train=7.5s
+uniform   m=    5,000 rep=4 rmse=9.1879 gap=0.1858 build=0.0s train=0.8s
+leverage  m=    5,000 rep=4 rmse=9.1421 gap=0.1697 build=8.2s train=0.8s
+coreset   m=    5,000 rep=4 rmse=9.0855 gap=0.1520 build=35.8s train=0.8s
+uniform   m=   10,000 rep=4 rmse=8.9581 gap=0.1205 build=0.0s train=0.9s
+leverage  m=   10,000 rep=4 rmse=8.9384 gap=0.1160 build=8.2s train=1.4s
+coreset   m=   10,000 rep=4 rmse=8.8326 gap=0.0902 build=35.8s train=0.8s
+uniform   m=   25,000 rep=4 rmse=8.7608 gap=0.0755 build=0.0s train=1.0s
+leverage  m=   25,000 rep=4 rmse=8.7099 gap=0.0627 build=8.2s train=1.0s
+coreset   m=   25,000 rep=4 rmse=8.6616 gap=0.0455 build=35.8s train=1.0s
+uniform   m=   50,000 rep=4 rmse=8.6556 gap=0.0489 build=0.0s train=1.1s
+leverage  m=   50,000 rep=4 rmse=8.6209 gap=0.0389 build=8.2s train=1.2s
+coreset   m=   50,000 rep=4 rmse=8.5867 gap=0.0275 build=35.8s train=1.1s
+uniform   m=  100,000 rep=4 rmse=8.6011 gap=0.0321 build=0.0s train=1.6s
+leverage  m=  100,000 rep=4 rmse=8.5826 gap=0.0262 build=8.2s train=1.6s
+coreset   m=  100,000 rep=4 rmse=8.5541 gap=0.0174 build=35.8s train=1.6s
+uniform   m=  250,000 rep=4 rmse=8.5608 gap=0.0200 build=0.0s train=2.8s
+leverage  m=  250,000 rep=4 rmse=8.5512 gap=0.0138 build=8.3s train=2.4s
+coreset   m=  250,000 rep=4 rmse=8.5324 gap=0.0090 build=35.8s train=3.1s
+uniform   m=  500,000 rep=4 rmse=8.5419 gap=0.0127 build=0.0s train=4.1s
+leverage  m=  500,000 rep=4 rmse=8.5301 gap=0.0089 build=8.3s train=4.2s
+coreset   m=  500,000 rep=4 rmse=8.5276 gap=0.0041 build=35.9s train=4.3s
+uniform   m=1,000,000 rep=4 rmse=8.5278 gap=0.0075 build=0.1s train=7.6s
+leverage  m=1,000,000 rep=4 rmse=8.5239 gap=0.0044 build=8.5s train=6.7s
+coreset   m=1,000,000 rep=4 rmse=8.5224 gap=0.0021 build=36.0s train=6.7s
